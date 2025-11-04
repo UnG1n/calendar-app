@@ -1,28 +1,26 @@
 <template>
-  <div id="app">
-    <img alt="Vue logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <div>
+    <AppCalendar :date="'2025-11-04'" @select="handleSelect" />
+    <p>Выбрано: {{ selected }}</p>
   </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import AppCalendar from './components/Calendar.vue'
 
 export default {
-  name: 'App',
   components: {
-    HelloWorld
+    AppCalendar
+  },
+  data() {
+    return {
+      selected: ''
+    }
+  },
+  methods: {
+    handleSelect(date) {
+      this.selected = date
+    }
   }
 }
 </script>
-
-<style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
-}
-</style>

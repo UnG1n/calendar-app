@@ -1,24 +1,23 @@
-# calendar-app
+# Календарь на Vue.js
 
-## Project setup
+Простой календарь на Vue 2. Переключение месяцев, выбор даты, смена языка.
+
+## Установка
+
 ```
 npm install
 ```
 
-### Compiles and hot-reloads for development
+## Запуск
+
 ```
 npm run serve
 ```
 
-### Compiles and minifies for production
-```
-npm run build
+## Использование
+
+```vue
+<AppCalendar :date="'2025-11-04'" @select="handleSelect" />
 ```
 
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+Поддерживает русский и английский языки. Можно задать начальную дату в формате "год-месяц-день".
